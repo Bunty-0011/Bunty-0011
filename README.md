@@ -109,8 +109,7 @@ An AI-powered smart parking management system that uses Machine Learning for pre
 - **General Secretary – Student Affairs**, IIIT Kalyani
 - Member — FOSS Club, IIIT Kalyani
 - Member — Sports Club, IIIT Kalyani
-- 🥈 **1st Runner-Up** — Innovat(e) Hackathon
-- 🥈 **1st Runner-Up** — InnovateX
+- 🥈 **1st Runner-Up** — InnovateX (IIIT kalyani)
 - 🥈 **1st Runner-Up** — Enigma Robotics
 
 ---
