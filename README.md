@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Bunty Sharma
+# Hi, I'm Bunty Sharma
 
 ### Computer Science Student | AI/ML & Data Science Enthusiast
 
