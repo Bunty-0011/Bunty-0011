@@ -69,3 +69,9 @@ A parking management application built to simplify parking-related operations.
 
 ---
 *Always learning. Always building.*
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bunty-0011&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bunty-0011&layout=compact&theme=transparent&hide_border=true)
